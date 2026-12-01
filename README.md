@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0061-rotate-list) |
 | [0086-partition-list](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0143-reorder-list) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0067-add-binary) |
 | [0115-distinct-subsequences](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0115-distinct-subsequences) |
+| [0125-valid-palindrome](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0205-isomorphic-strings) |
