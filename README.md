@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0067-add-binary) |
 | [0115-distinct-subsequences](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0115-distinct-subsequences) |
+| [0131-palindrome-partitioning](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0242-valid-anagram) |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0085-maximal-rectangle) |
 | [0115-distinct-subsequences](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0115-distinct-subsequences) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0131-palindrome-partitioning](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0131-palindrome-partitioning) |
 | [0486-predict-the-winner](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0486-predict-the-winner) |
 | [0907-sum-of-subarray-minimums](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0907-sum-of-subarray-minimums) |
 | [0940-distinct-subsequences-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0940-distinct-subsequences-ii) |
@@ -382,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0131-palindrome-partitioning) |
 ## Bit Manipulation
 |  |
 | ------- |
