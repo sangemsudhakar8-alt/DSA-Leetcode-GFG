@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0088-merge-sorted-array) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0067-add-binary) |
+| [0079-word-search](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0131-palindrome-partitioning) |
@@ -357,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0079-word-search) |
 | [0100-same-tree](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0100-same-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
@@ -383,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0037-sudoku-solver) |
+| [0079-word-search](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0085-maximal-rectangle) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Monotonic Queue
@@ -406,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0131-palindrome-partitioning) |
 ## Bit Manipulation
