@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0051-n-queens) |
+| [0054-spiral-matrix](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0084-largest-rectangle-in-histogram) |
@@ -346,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0067-add-binary) |
 | [0735-asteroid-collision](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0735-asteroid-collision) |
 | [1441-build-an-array-with-stack-operations](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/1441-build-an-array-with-stack-operations) |
@@ -398,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0037-sudoku-solver) |
+| [0054-spiral-matrix](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0085-maximal-rectangle) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
