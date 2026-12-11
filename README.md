@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1441-build-an-array-with-stack-operations](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/1441-build-an-array-with-stack-operations) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1901-find-a-peak-element-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/1901-find-a-peak-element-ii) |
 | [2256-minimum-average-difference](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2295-replace-elements-in-an-array](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/2295-replace-elements-in-an-array) |
@@ -406,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0085-maximal-rectangle) |
+| [1901-find-a-peak-element-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/1901-find-a-peak-element-ii) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Monotonic Queue
 |  |
@@ -417,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0287-find-the-duplicate-number) |
 | [1201-ugly-number-iii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/1201-ugly-number-iii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1901-find-a-peak-element-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/1901-find-a-peak-element-ii) |
 ## Backtracking
 |  |
 | ------- |
