@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0015-3sum) |
 | [0036-valid-sudoku](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0039-combination-sum) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0005-longest-palindromic-substring) |
+| [0015-3sum](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0061-rotate-list) |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0148-sort-list) |
