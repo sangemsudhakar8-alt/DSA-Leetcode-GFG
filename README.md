@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0054-spiral-matrix) |
+| [0056-merge-intervals](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0084-largest-rectangle-in-histogram) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0047-permutations-ii) |
+| [0056-merge-intervals](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0148-sort-list) |
 | [0242-valid-anagram](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0242-valid-anagram) |
@@ -483,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0455-assign-cookies) |
 ## Minimax
 |  |
