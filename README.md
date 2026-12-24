@@ -200,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0371-sum-of-two-integers) |
 | [0486-predict-the-winner](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0486-predict-the-winner) |
 | [0523-continuous-subarray-sum](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0523-continuous-subarray-sum) |
@@ -558,4 +559,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0322-coin-change) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
