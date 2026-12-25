@@ -204,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0371-sum-of-two-integers) |
 | [0486-predict-the-winner](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0486-predict-the-winner) |
 | [0523-continuous-subarray-sum](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0523-continuous-subarray-sum) |
+| [0672-bulb-switcher-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/1201-ugly-number-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/1903-largest-odd-number-in-string) |
@@ -409,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0079-word-search) |
 | [0100-same-tree](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0144-binary-tree-preorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0672-bulb-switcher-ii) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -478,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0287-find-the-duplicate-number) |
 | [0371-sum-of-two-integers](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0371-sum-of-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0672-bulb-switcher-ii) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Z Algorithm
@@ -497,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0100-same-tree) |
 | [0322-coin-change](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0322-coin-change) |
+| [0672-bulb-switcher-ii](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0672-bulb-switcher-ii) |
 ## Quicksort
 |  |
 | ------- |
