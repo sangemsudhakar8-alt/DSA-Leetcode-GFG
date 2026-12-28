@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0239-sliding-window-maximum) |
 | [0287-find-the-duplicate-number](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0287-find-the-duplicate-number) |
 | [0322-coin-change](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0322-coin-change) |
+| [0347-top-k-frequent-elements](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0347-top-k-frequent-elements) |
 | [0455-assign-cookies](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0455-assign-cookies) |
 | [0486-predict-the-winner](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0486-predict-the-winner) |
 | [0496-next-greater-element-i](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0496-next-greater-element-i) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0148-sort-list) |
 | [0242-valid-anagram](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0455-assign-cookies) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0160-intersection-of-two-linked-lists) |
 | [0205-isomorphic-strings](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0496-next-greater-element-i) |
@@ -270,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0451-sort-characters-by-frequency) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -278,10 +282,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0239-sliding-window-maximum) |
+| [0347-top-k-frequent-elements](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0451-sort-characters-by-frequency) |
 ## Bucket Sort
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0451-sort-characters-by-frequency) |
 ## Bracket Sequences
 |  |
@@ -369,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0148-sort-list](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0148-sort-list) |
 | [0191-number-of-1-bits](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0191-number-of-1-bits) |
+| [0347-top-k-frequent-elements](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0347-top-k-frequent-elements) |
 ## Merge Sort
 |  |
 | ------- |
@@ -571,4 +578,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0319-bulb-switcher) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
