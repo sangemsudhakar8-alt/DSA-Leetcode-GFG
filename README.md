@@ -589,4 +589,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/0347-top-k-frequent-elements) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/sangemsudhakar8-alt/DSA-Leetcode-GFG/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
